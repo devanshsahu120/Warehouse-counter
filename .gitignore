@@ -1,0 +1,5 @@
+venv/
+results/
+datasets/
+models/best.pt
+__pycache__/
