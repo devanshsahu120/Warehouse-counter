@@ -81,7 +81,7 @@ warehouse-counter/
 ### Requirements
 - macOS 12+ (Apple Silicon or Intel), Linux, or Windows
 - Python 3.11
-- 4 GB RAM minimum (8 GB recommended)
+- 4 GB RAM minimum (8 GB recommend)
 - 2 GB free disk space
 
 ### Setup
