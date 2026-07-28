@@ -13,7 +13,7 @@
 
 An end-to-end computer vision system that detects and counts every product on a retail or warehouse shelf from a single photo. Built with **YOLOv8** and trained on the **SKU-110K dataset** (11,762 supermarket shelf images, 1.73 million bounding box annotations) — one of the largest and most challenging dense object detection datasets in the world.
 
-> Detects 200+ densely packed products per image with high accuracy, outputs annotated images, JSON reports, and CSV audit logs — ready for real-world deployment.
+> Detects 200+ densely packed product per image with high accurate, outputs annotated images, JSON reports, and CSV audit logs — ready for real-world deployment.
 
 ---
 
